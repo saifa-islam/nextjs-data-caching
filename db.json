@@ -1,0 +1,66 @@
+
+{
+    "products": [
+      {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "category": "Electronics",
+        "price": 2500,
+        "description": "Enjoy high-quality sound with these comfortable wireless headphones. Perfect for music, gaming, and online meetings.",
+        "image": "https://placehold.co/300x200?text=Headphones",
+        "rating": 4.5,
+        "stock": 20
+      },
+      {
+        "id": 2,
+        "name": "Smart Watch",
+        "category": "Electronics",
+        "price": 3500,
+        "description": "Track your daily activities, monitor your heart rate, and stay connected with this stylish smartwatch.",
+        "image": "https://placehold.co/300x200?text=Smart+Watch",
+        "rating": 4.3,
+        "stock": 15
+      },
+      {
+        "id": 3,
+        "name": "Running Shoes",
+        "category": "Fashion",
+        "price": 2200,
+        "description": "Lightweight and comfortable running shoes designed for walking, running, and everyday activities.",
+        "image": "https://placehold.co/300x200?text=Shoes",
+        "rating": 4.7,
+        "stock": 30
+      },
+      {
+        "id": 4,
+        "name": "Travel Backpack",
+        "category": "Accessories",
+        "price": 1800,
+        "description": "A spacious and durable backpack with multiple compartments to keep your books, laptop, and travel essentials organized.",
+        "image": "https://placehold.co/300x200?text=Backpack",
+        "rating": 4.2,
+        "stock": 25
+      },
+      {
+        "id": 5,
+        "name": "Bluetooth Speaker",
+        "category": "Electronics",
+        "price": 1500,
+        "description": "Enjoy clear and powerful sound anywhere with this portable Bluetooth speaker. It offers easy connectivity and long battery life.",
+        "image": "https://placehold.co/300x200?text=Speaker",
+        "rating": 4.4,
+        "stock": 18
+      },
+      {
+        "id": 6,
+        "name": "Water Bottle",
+        "category": "Lifestyle",
+        "price": 500,
+        "description": "A reusable stainless steel water bottle that is easy to carry and helps keep your drinks cool throughout the day.",
+        "image": "https://placehold.co/300x200?text=Water+Bottle",
+        "rating": 4.6,
+        "stock": 40
+      }
+    ]
+  }
+  
