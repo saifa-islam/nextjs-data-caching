@@ -1,7 +1,7 @@
 import React from 'react';
 
 //to take 3sec to load
-await new Promise(resolve => setTimeout(resolve, 3000));
+//await new Promise(resolve => setTimeout(resolve, 3000));
 
 //Types of data processing
 // GET
